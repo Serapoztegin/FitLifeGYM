@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitLife Gym - Packages</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container nav">
+            <h1 class="logo">FitLife Gym</h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="register.html">Register</a></li>
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="packages-section">
+        <div class="container">
+            <h2 class="section-title">Membership Packages</h2>
+            <p class="section-subtitle">Choose the package that best fits your fitness goals.</p>
+
+            <div class="package-cards">
+                <div class="package-card">
+                    <h3>Monthly Plan</h3>
+                    <p class="price">$30</p>
+                    <ul>
+                        <li>Full gym access</li>
+                        <li>Cardio and weight area</li>
+                        <li>Locker room access</li>
+                    </ul>
+                    <button class="btn select-package" data-package="Monthly">Select Plan</button>
+                </div>
+
+                <div class="package-card featured-package">
+                    <h3>Quarterly Plan</h3>
+                    <p class="price">$80</p>
+                    <ul>
+                        <li>Full gym access</li>
+                        <li>Group classes included</li>
+                        <li>1 free trainer consultation</li>
+                    </ul>
+                    <button class="btn select-package" data-package="Quarterly">Select Plan</button>
+                </div>
+
+                <div class="package-card">
+                    <h3>Yearly Plan</h3>
+                    <p class="price">$250</p>
+                    <ul>
+                        <li>Unlimited gym access</li>
+                        <li>All group classes</li>
+                        <li>3 free trainer consultations</li>
+                    </ul>
+                    <button class="btn select-package" data-package="Yearly">Select Plan</button>
+                </div>
+            </div>
+
+            <p id="packageMessage" class="message"></p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 FitLife Gym. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
